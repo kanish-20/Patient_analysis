@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare PCA</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Healthcare Patient PCA Analysis</h1>
+        <form method="POST">
+            <label>Age:</label><input type="number" name="age" step="1" required><br>
+            <label>Blood Pressure:</label><input type="number" name="bp" step="1" required><br>
+            <label>Heart Rate:</label><input type="number" name="hr" step="1" required><br>
+            <button type="submit">Predict PCA</button>
+        </form>
+        {% if pc1 is not none %}
+            <h2>PCA Result:</h2>
+            <p>PC1: {{ pc1 }}</p>
+            <p>PC2: {{ pc2 }}</p>
+        {% endif %}
+    </div>
+</body>
+</html>
